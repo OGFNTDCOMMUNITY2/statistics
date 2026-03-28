@@ -1043,5 +1043,44 @@
                 "Cooldown": 0.8
             }
         ]
+    },   
+    "Cakebear": {
+        "Type": "Single",
+        "Image": "rbxassetid://138881464229887",
+        "Rarity": "Secret",
+        "PlacePrice": 1250,
+        "Max": 3,
+        "Offset": 0.3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 7,
+                "Damage": 100,
+                "Cooldown": 1
+            },
+            {
+                "Price": 2450,
+                "Range": 9,
+                "Damage": 145,
+                "Cooldown": 0.9
+            },
+            {
+                "Price": 4500,
+                "Range": 11,
+                "Damage": 210,
+                "Cooldown": 0.8
+            },
+            {
+                "Price": 7000,
+                "Range": 13,
+                "Damage": 235,
+                "Cooldown": 0.75
+            }
+        ]
     }
 }

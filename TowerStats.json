@@ -1046,7 +1046,7 @@
     },
     "Celebration Freddy": {
         "Type": "Single",
-        "Image": "rbxassetid://16620053009",
+        "Image": "rbxassetid://92460335555494",
         "Rarity": "Epic",
         "PlacePrice": 750,
         "Max": 4,
@@ -1064,19 +1064,19 @@
                 "Cooldown": 1
             },
             {
-                "Price": 500,
+                "Price": 1500,
                 "Range": 12,
                 "Damage": 60,
                 "Cooldown": 1
             },
             {
-                "Price": 750,
+                "Price": 2250,
                 "Range": 14,
                 "Damage": 85,
                 "Cooldown": 1
             },
             {
-                "Price": 1250,
+                "Price": 4000,
                 "Range": 15,
                 "Damage": 100,
                 "Cooldown": 0.75

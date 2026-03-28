@@ -828,25 +828,25 @@
             {
                 "Price": 0,
                 "Range": 15,
-                "Damage": 5,
+                "Damage": 25,
                 "Cooldown": 0.75
             },
             {
                 "Price": 800,
                 "Range": 18,
-                "Damage": 7,
+                "Damage": 35,
                 "Cooldown": 0.75
             },
             {
                 "Price": 1200,
                 "Range": 20,
-                "Damage": 10,
+                "Damage": 45,
                 "Cooldown": 0.75
             },
             {
                 "Price": 1600,
                 "Range": 20,
-                "Damage": 14,
+                "Damage": 55,
                 "Cooldown": 0.75
             }
         ]
@@ -1098,25 +1098,25 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 7,
+                "Range": 9,
                 "Damage": 300,
                 "Cooldown": 1
             },
             {
                 "Price": 2450,
-                "Range": 10,
+                "Range": 12,
                 "Damage": 345,
                 "Cooldown": 0.9
             },
             {
                 "Price": 4500,
-                "Range": 12,
+                "Range": 14,
                 "Damage": 375,
                 "Cooldown": 0.8
             },
             {
                 "Price": 7000,
-                "Range": 14,
+                "Range": 16,
                 "Damage": 425,
                 "Cooldown": 0.75
             }
